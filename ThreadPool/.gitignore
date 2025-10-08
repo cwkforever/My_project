@@ -1,0 +1,17 @@
+# 编译目录
+x64/
+Debug/
+Release/
+
+# VS 配置文件
+.vs/
+*.suo
+*.ipch
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.obj
+*.idb
+*.recipe
+*.vcxproj.user
